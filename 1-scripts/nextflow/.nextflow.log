@@ -1,0 +1,212 @@
+dic.-03 18:21:04.936 [main] DEBUG nextflow.cli.Launcher - $> nextflow run main.nf
+dic.-03 18:21:05.037 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 26.04.6
+dic.-03 18:21:05.055 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/home/suaria/.nextflow/plugins; core-plugins: nf-amazon@3.9.2,nf-azure@1.22.6,nf-cloudcache@0.6.0,nf-codecommit@0.5.3,nf-console@1.3.0,nf-google@1.27.3,nf-k8s@1.5.4,nf-seqera@0.21.1,nf-tower@1.28.2,nf-wave@1.21.0
+dic.-03 18:21:05.073 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+dic.-03 18:21:05.073 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+dic.-03 18:21:05.075 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.14.1 in 'deployment' mode
+dic.-03 18:21:05.087 [main] DEBUG nextflow.util.RetryConfig - Missing nextflow session - using default retry config
+dic.-03 18:21:05.187 [main] DEBUG nextflow.plugin.PluginUpdater - Using plugin repository: HttpPluginRepository [registry]; url=https://registry.nextflow.io/api
+dic.-03 18:21:05.191 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+dic.-03 18:21:05.214 [main] DEBUG nextflow.config.ConfigBuilder - Found config local: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/nextflow.config
+dic.-03 18:21:05.218 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/nextflow.config
+dic.-03 18:21:05.221 [main] DEBUG nextflow.config.ConfigParserFactory - Using config parser v2
+dic.-03 18:21:05.235 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `standard`
+dic.-03 18:21:05.477 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+dic.-03 18:21:05.477 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+dic.-03 18:21:05.488 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /home/suaria/.nextflow/secrets/store.json
+dic.-03 18:21:05.490 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@517a2b0] - activable => nextflow.secret.LocalSecretsProvider@517a2b0
+dic.-03 18:21:05.498 [main] DEBUG nextflow.cli.CmdRun - Launching `main.nf` [suspicious_hawking] - revision: df572bb4ce
+dic.-03 18:21:05.557 [main] DEBUG nextflow.Session - Session UUID: 51644c39-d1ee-4b63-9a49-3697044dc0cb
+dic.-03 18:21:05.557 [main] DEBUG nextflow.Session - Run name: suspicious_hawking
+dic.-03 18:21:05.557 [main] DEBUG nextflow.Session - Executor pool size: 12
+dic.-03 18:21:05.564 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+dic.-03 18:21:05.569 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=36; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+dic.-03 18:21:05.589 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 26.04.6 build 12646
+  Created: 09-07-2026 18:49 UTC (12:49 CDT)
+  System: Linux 7.3.1-1-cachyos
+  Runtime: Groovy 4.0.31 on OpenJDK 64-Bit Server VM 17.0.20.1+1
+  Encoding: UTF-8 (UTF-8)
+  Process: 154299@SuTuzi [127.0.1.1]
+  CPUs: 12 - Mem: 27.2 GB (1.4 GB) - Swap: 57.9 GB (56.3 GB)
+dic.-03 18:21:05.606 [main] DEBUG nextflow.Session - Work-dir: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work [btrfs]
+dic.-03 18:21:05.607 [main] DEBUG nextflow.Session - Script base path does not exist or is not a directory: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/bin
+dic.-03 18:21:05.613 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+dic.-03 18:21:05.621 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+dic.-03 18:21:05.622 [main] DEBUG nextflow.Session - Observer factory (v2): DefaultObserverFactory
+dic.-03 18:21:05.655 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+dic.-03 18:21:05.662 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 13; maxThreads: 1000
+dic.-03 18:21:05.710 [main] DEBUG nextflow.Session - Session start
+dic.-03 18:21:05.714 [main] DEBUG nextflow.script.ScriptLoaderFactory - Using script parser v2
+dic.-03 18:21:06.443 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+dic.-03 18:21:06.648 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+dic.-03 18:21:06.649 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+dic.-03 18:21:06.656 [main] DEBUG nextflow.executor.Executor - [warm up] executor > local
+dic.-03 18:21:06.662 [main] DEBUG n.processor.LocalPollingMonitor - Creating local task monitor for executor 'local' > cpus=12; memory=27.2 GB; capacity=12; pollInterval=100ms; dumpInterval=5m
+dic.-03 18:21:06.664 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: local)
+dic.-03 18:21:06.699 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'setup_env': maxForks=0; fair=false; array=0
+dic.-03 18:21:06.818 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+dic.-03 18:21:06.818 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+dic.-03 18:21:06.819 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'GWAS_prep:VALIDATE:integrity_check': maxForks=0; fair=false; array=0
+dic.-03 18:21:06.835 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+dic.-03 18:21:06.836 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+dic.-03 18:21:06.837 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'GWAS_prep:standard_qc': maxForks=0; fair=false; array=0
+dic.-03 18:21:06.842 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+dic.-03 18:21:06.842 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+dic.-03 18:21:06.843 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'GWAS_prep:rm_dups': maxForks=0; fair=false; array=0
+dic.-03 18:21:06.845 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+dic.-03 18:21:06.845 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+dic.-03 18:21:06.846 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'GWAS_prep:rm_ambiguous': maxForks=0; fair=false; array=0
+dic.-03 18:21:06.852 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+dic.-03 18:21:06.853 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+dic.-03 18:21:06.853 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'TARGET_prep:unzip': maxForks=0; fair=false; array=0
+dic.-03 18:21:06.858 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+dic.-03 18:21:06.858 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+dic.-03 18:21:06.859 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'TARGET_prep:judge_sample_size': maxForks=0; fair=false; array=0
+dic.-03 18:21:06.867 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+dic.-03 18:21:06.867 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+dic.-03 18:21:06.868 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'TARGET_prep:plink_qc': maxForks=0; fair=false; array=0
+dic.-03 18:21:06.871 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+dic.-03 18:21:06.871 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+dic.-03 18:21:06.872 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'TARGET_prep:rm_hicosnps': maxForks=0; fair=false; array=0
+dic.-03 18:21:06.875 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+dic.-03 18:21:06.875 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+dic.-03 18:21:06.876 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'TARGET_prep:het_rate': maxForks=0; fair=false; array=0
+dic.-03 18:21:06.880 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+dic.-03 18:21:06.880 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+dic.-03 18:21:06.881 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'TARGET_prep:filter_het': maxForks=0; fair=false; array=0
+dic.-03 18:21:06.886 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+dic.-03 18:21:06.886 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+dic.-03 18:21:06.886 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'missmatching_snps': maxForks=0; fair=false; array=0
+dic.-03 18:21:06.890 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+dic.-03 18:21:06.890 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+dic.-03 18:21:06.891 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'duplicate_snps_general': maxForks=0; fair=false; array=0
+dic.-03 18:21:06.894 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+dic.-03 18:21:06.894 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+dic.-03 18:21:06.895 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'check_sex': maxForks=0; fair=false; array=0
+dic.-03 18:21:06.898 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+dic.-03 18:21:06.898 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+dic.-03 18:21:06.899 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'relatedness': maxForks=0; fair=false; array=0
+dic.-03 18:21:06.903 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+dic.-03 18:21:06.903 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+dic.-03 18:21:06.904 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'final_qc': maxForks=0; fair=false; array=0
+dic.-03 18:21:06.913 [main] DEBUG nextflow.Session - Process names: TARGET_prep:rm_hicosnps, TARGET_prep:het_rate, standard_qc, unzip, GWAS_prep:rm_ambiguous, setup_env, GWAS_prep:rm_dups, plink_qc, TARGET_prep:judge_sample_size, TARGET_prep:unzip, duplicate_snps_general, final_qc, missmatching_snps, TARGET_prep:filter_het, relatedness, filter_het, rm_hicosnps, rm_dups, check_sex, TARGET_prep:plink_qc, integrity_check, rm_ambiguous, het_rate, judge_sample_size, GWAS_prep:VALIDATE:integrity_check, GWAS_prep:standard_qc
+dic.-03 18:21:06.915 [main] DEBUG nextflow.Session - Igniting dataflow network (17)
+dic.-03 18:21:06.916 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > setup_env
+dic.-03 18:21:06.932 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > GWAS_prep:VALIDATE:integrity_check
+dic.-03 18:21:06.932 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > GWAS_prep:standard_qc
+dic.-03 18:21:06.932 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > GWAS_prep:rm_dups
+dic.-03 18:21:06.932 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > GWAS_prep:rm_ambiguous
+dic.-03 18:21:06.933 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > TARGET_prep:unzip
+dic.-03 18:21:06.933 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > TARGET_prep:judge_sample_size
+dic.-03 18:21:06.933 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > TARGET_prep:plink_qc
+dic.-03 18:21:06.933 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > TARGET_prep:rm_hicosnps
+dic.-03 18:21:06.933 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > TARGET_prep:het_rate
+dic.-03 18:21:06.933 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > TARGET_prep:filter_het
+dic.-03 18:21:06.933 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > missmatching_snps
+dic.-03 18:21:06.933 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > duplicate_snps_general
+dic.-03 18:21:06.933 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > check_sex
+dic.-03 18:21:06.933 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > relatedness
+dic.-03 18:21:06.934 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > final_qc
+dic.-03 18:21:06.935 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  _nf_script_3fd5761dcb1775b5: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/GENERAL/check_sex.nf
+  _nf_script_39c28c2278a6f046: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/GWAS_prep/main.nf
+  _nf_script_a3c891779650994e: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/TARGET_prep/rm_hicosnps.nf
+  _nf_script_3e1c4406ffe9579b: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/TARGET_prep/het_rate.nf
+  _nf_script_e710251682c0f465: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/TARGET_prep/filter_het.nf
+  _nf_script_eeed239a03e8feae: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/GWAS_prep/rm_dups.nf
+  _nf_script_9f185e6e623c4731: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/TARGET_prep/main.nf
+  _nf_script_33a430d682f8a52d: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/GENERAL/relatedness.nf
+  _nf_script_d2c1ef266cee22ba: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/GWAS_prep/standard_qc.nf
+  _nf_script_b7d0aea53d62e395: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/GWAS_prep/rm_ambiguous.nf
+  _nf_script_0583cdb6b1c242e1: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/TARGET_prep/judge_sample_size.nf
+  _nf_script_236b39f1f610db0d: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/TARGET_prep/unzip.nf
+  _nf_script_60ddd65ca1fdeb90: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/TARGET_prep/plink_qc.nf
+  _nf_script_cce01b8151780e6c: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/GENERAL/final_qc.nf
+  _nf_script_8cce40a621e02385: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/GWAS_prep/validate.nf
+  _nf_script_ad40a50b09c518b4: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/GENERAL/missmatching_snps.nf
+  _nf_script_3bf1f40f5fbe5626: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/GENERAL/duplicate_snps_general.nf
+  _nf_script_b444ea1558720f31: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/GENERAL/setup_env.nf
+  Main: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/main.nf
+dic.-03 18:21:06.935 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
+dic.-03 18:21:06.935 [main] DEBUG nextflow.Session - Session await
+dic.-03 18:21:06.995 [Actor Thread 12] INFO  nextflow.conda.CondaCache - Creating env using conda: ../../2-data/env/PRS_env.yml [cache /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work/conda/env-eeca5d80eb05634ca47f4f9285debda6]
+dic.-03 18:21:16.210 [Actor Thread 12] DEBUG nextflow.conda.CondaCache - 'conda' create complete env=../../2-data/env/PRS_env.yml path=/home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work/conda/env-eeca5d80eb05634ca47f4f9285debda6
+dic.-03 18:21:16.261 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+dic.-03 18:21:16.263 [Task submitter] INFO  nextflow.Session - [67/af4685] Submitted process > setup_env
+dic.-03 18:21:16.272 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+dic.-03 18:21:16.273 [Task submitter] INFO  nextflow.Session - [ef/2c32f4] Submitted process > GWAS_prep:VALIDATE:integrity_check (2)
+dic.-03 18:21:16.280 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+dic.-03 18:21:16.280 [Task submitter] INFO  nextflow.Session - [af/d4b94c] Submitted process > TARGET_prep:unzip
+dic.-03 18:21:16.284 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+dic.-03 18:21:16.285 [Task submitter] INFO  nextflow.Session - [ae/0c0fbc] Submitted process > GWAS_prep:VALIDATE:integrity_check (1)
+dic.-03 18:21:18.263 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 4; name: GWAS_prep:VALIDATE:integrity_check (2); status: COMPLETED; exit: 0; error: -; workDir: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work/ef/2c32f4a56ea06a0f57012abf2c29f2]
+dic.-03 18:21:18.265 [Task monitor] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'TaskFinalizer' minSize=10; maxSize=36; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+dic.-03 18:21:18.271 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 3; name: GWAS_prep:VALIDATE:integrity_check (1); status: COMPLETED; exit: 0; error: -; workDir: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work/ae/0c0fbc8cba74c50b4044250a211fd3]
+dic.-03 18:21:18.309 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+dic.-03 18:21:18.310 [Task submitter] INFO  nextflow.Session - [ca/b17969] Submitted process > GWAS_prep:standard_qc (2)
+dic.-03 18:21:18.316 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+dic.-03 18:21:18.317 [Task submitter] INFO  nextflow.Session - [54/f0acac] Submitted process > GWAS_prep:standard_qc (1)
+dic.-03 18:21:18.821 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 2; name: TARGET_prep:unzip; status: COMPLETED; exit: 0; error: -; workDir: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work/af/d4b94cefb6a71af629753dde17b727]
+dic.-03 18:21:18.845 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+dic.-03 18:21:18.846 [Task submitter] INFO  nextflow.Session - [0a/793470] Submitted process > TARGET_prep:judge_sample_size
+dic.-03 18:21:18.850 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+dic.-03 18:21:18.851 [Task submitter] INFO  nextflow.Session - [9d/8d3a33] Submitted process > TARGET_prep:plink_qc
+dic.-03 18:21:20.827 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 7; name: TARGET_prep:judge_sample_size; status: COMPLETED; exit: 0; error: -; workDir: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work/0a/793470d94c413d130adc614b33b59e]
+dic.-03 18:21:21.026 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 8; name: TARGET_prep:plink_qc; status: COMPLETED; exit: 0; error: -; workDir: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work/9d/8d3a33460217976c79cb6e51711dd4]
+dic.-03 18:21:21.042 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+dic.-03 18:21:21.043 [Task submitter] INFO  nextflow.Session - [d2/fab595] Submitted process > TARGET_prep:rm_hicosnps
+dic.-03 18:21:22.154 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 1; name: setup_env; status: COMPLETED; exit: 0; error: -; workDir: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work/67/af4685bba925a425d8500aa63d6052]
+dic.-03 18:21:23.619 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 6; name: GWAS_prep:standard_qc (2); status: COMPLETED; exit: 0; error: -; workDir: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work/ca/b17969e9135575e267937fac70f0d0]
+dic.-03 18:21:23.629 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+dic.-03 18:21:23.630 [Task submitter] INFO  nextflow.Session - [ba/78c1c8] Submitted process > GWAS_prep:rm_dups (1)
+dic.-03 18:21:23.679 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 5; name: GWAS_prep:standard_qc (1); status: COMPLETED; exit: 0; error: -; workDir: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work/54/f0acac6ff391eed581fbfb4de04758]
+dic.-03 18:21:23.688 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+dic.-03 18:21:23.688 [Task submitter] INFO  nextflow.Session - [ea/bc2d14] Submitted process > GWAS_prep:rm_dups (2)
+dic.-03 18:21:24.042 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 9; name: TARGET_prep:rm_hicosnps; status: COMPLETED; exit: 0; error: -; workDir: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work/d2/fab5954bb3562d3957b111a458bde7]
+dic.-03 18:21:24.057 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+dic.-03 18:21:24.057 [Task submitter] INFO  nextflow.Session - [69/ffe357] Submitted process > TARGET_prep:het_rate
+dic.-03 18:21:26.196 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 12; name: TARGET_prep:het_rate; status: COMPLETED; exit: 0; error: -; workDir: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work/69/ffe35757225469687173167b77e7f2]
+dic.-03 18:21:26.203 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+dic.-03 18:21:26.204 [Task submitter] INFO  nextflow.Session - [27/69747e] Submitted process > TARGET_prep:filter_het
+dic.-03 18:21:27.921 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 13; name: TARGET_prep:filter_het; status: COMPLETED; exit: 0; error: -; workDir: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work/27/69747e99154b11612376b20c00f93e]
+dic.-03 18:21:27.928 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+dic.-03 18:21:27.930 [Task submitter] INFO  nextflow.Session - [e0/cd6d33] Submitted process > check_sex
+dic.-03 18:21:28.742 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 10; name: GWAS_prep:rm_dups (1); status: COMPLETED; exit: 0; error: -; workDir: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work/ba/78c1c871077a576ace440b5548692a]
+dic.-03 18:21:28.749 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+dic.-03 18:21:28.750 [Task submitter] INFO  nextflow.Session - [3d/9dc7e5] Submitted process > GWAS_prep:rm_ambiguous (1)
+dic.-03 18:21:28.825 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 11; name: GWAS_prep:rm_dups (2); status: COMPLETED; exit: 0; error: -; workDir: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work/ea/bc2d14705cde6c30828c291cd4acfb]
+dic.-03 18:21:28.833 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+dic.-03 18:21:28.833 [Task submitter] INFO  nextflow.Session - [9d/8b6594] Submitted process > GWAS_prep:rm_ambiguous (2)
+dic.-03 18:21:29.985 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 14; name: check_sex; status: COMPLETED; exit: 0; error: -; workDir: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work/e0/cd6d338867f85bd041e765066c3f31]
+dic.-03 18:21:29.993 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+dic.-03 18:21:29.994 [Task submitter] INFO  nextflow.Session - [e7/b61b95] Submitted process > relatedness
+dic.-03 18:21:33.455 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 17; name: relatedness; status: COMPLETED; exit: 0; error: -; workDir: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work/e7/b61b9549dcec1fb35b53f94c64816f]
+dic.-03 18:21:33.829 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 15; name: GWAS_prep:rm_ambiguous (1); status: COMPLETED; exit: 0; error: -; workDir: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work/3d/9dc7e5604a077bfa16ffacfca1ef75]
+dic.-03 18:21:33.840 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+dic.-03 18:21:33.841 [Task submitter] INFO  nextflow.Session - [bd/9d27ba] Submitted process > missmatching_snps (1)
+dic.-03 18:21:33.867 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 16; name: GWAS_prep:rm_ambiguous (2); status: COMPLETED; exit: 0; error: -; workDir: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work/9d/8b6594e873b0e861bbd27261debc28]
+dic.-03 18:21:33.877 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+dic.-03 18:21:33.877 [Task submitter] INFO  nextflow.Session - [60/5a0b26] Submitted process > missmatching_snps (2)
+dic.-03 18:21:40.948 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 18; name: missmatching_snps (1); status: COMPLETED; exit: 0; error: -; workDir: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work/bd/9d27ba4da92be08efadb0337d2a35e]
+dic.-03 18:21:40.958 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+dic.-03 18:21:40.959 [Task submitter] INFO  nextflow.Session - [35/e9b489] Submitted process > duplicate_snps_general (1)
+dic.-03 18:21:41.056 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 19; name: missmatching_snps (2); status: COMPLETED; exit: 0; error: -; workDir: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work/60/5a0b26a4387d7fb264da02a0386fda]
+dic.-03 18:21:41.063 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+dic.-03 18:21:41.064 [Task submitter] INFO  nextflow.Session - [52/a76f17] Submitted process > duplicate_snps_general (2)
+dic.-03 18:21:43.045 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 20; name: duplicate_snps_general (1); status: COMPLETED; exit: 0; error: -; workDir: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work/35/e9b4891637cb875ecb9b4928c7ecd1]
+dic.-03 18:21:43.051 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 21; name: duplicate_snps_general (2); status: COMPLETED; exit: 0; error: -; workDir: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work/52/a76f17ef614406f00aff562f7c4339]
+dic.-03 18:21:43.054 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+dic.-03 18:21:43.054 [Task submitter] INFO  nextflow.Session - [3d/7ec974] Submitted process > final_qc (1)
+dic.-03 18:21:43.062 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+dic.-03 18:21:43.062 [Task submitter] INFO  nextflow.Session - [98/90b1ba] Submitted process > final_qc (2)
+dic.-03 18:21:45.099 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 23; name: final_qc (2); status: COMPLETED; exit: 0; error: -; workDir: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work/98/90b1baec6ccdab73a2b6d782cb2704]
+dic.-03 18:21:45.107 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 22; name: final_qc (1); status: COMPLETED; exit: 0; error: -; workDir: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work/3d/7ec9746eb303cf6550428656d88a64]
+dic.-03 18:21:45.110 [main] DEBUG nextflow.Session - Session await > all processes finished
+dic.-03 18:21:45.208 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: local) - terminating tasks monitor poll loop
+dic.-03 18:21:45.208 [main] DEBUG nextflow.Session - Session await > all barriers passed
+dic.-03 18:21:45.211 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'TaskFinalizer' shutdown completed (hard=false)
+dic.-03 18:21:45.233 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=23; failedCount=0; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=1m 21s; failedDuration=0ms; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=5; peakCpus=5; peakMemory=0; ]
+dic.-03 18:21:45.278 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
+dic.-03 18:21:45.295 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'FileTransfer' shutdown completed (hard=false)
+dic.-03 18:21:45.295 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye

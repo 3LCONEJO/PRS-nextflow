@@ -1,0 +1,78 @@
+dic.-03 18:20:04.147 [main] DEBUG nextflow.cli.Launcher - $> nextflow run main.nf
+dic.-03 18:20:04.300 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 26.04.6
+dic.-03 18:20:04.325 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/home/suaria/.nextflow/plugins; core-plugins: nf-amazon@3.9.2,nf-azure@1.22.6,nf-cloudcache@0.6.0,nf-codecommit@0.5.3,nf-console@1.3.0,nf-google@1.27.3,nf-k8s@1.5.4,nf-seqera@0.21.1,nf-tower@1.28.2,nf-wave@1.21.0
+dic.-03 18:20:04.358 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+dic.-03 18:20:04.359 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+dic.-03 18:20:04.361 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.14.1 in 'deployment' mode
+dic.-03 18:20:04.378 [main] DEBUG nextflow.util.RetryConfig - Missing nextflow session - using default retry config
+dic.-03 18:20:04.521 [main] DEBUG nextflow.plugin.PluginUpdater - Using plugin repository: HttpPluginRepository [registry]; url=https://registry.nextflow.io/api
+dic.-03 18:20:04.525 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+dic.-03 18:20:04.550 [main] DEBUG nextflow.config.ConfigBuilder - Found config local: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/nextflow.config
+dic.-03 18:20:04.552 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/nextflow.config
+dic.-03 18:20:04.555 [main] DEBUG nextflow.config.ConfigParserFactory - Using config parser v2
+dic.-03 18:20:04.570 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `standard`
+dic.-03 18:20:04.836 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+dic.-03 18:20:04.836 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+dic.-03 18:20:04.846 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /home/suaria/.nextflow/secrets/store.json
+dic.-03 18:20:04.851 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@7724704f] - activable => nextflow.secret.LocalSecretsProvider@7724704f
+dic.-03 18:20:04.860 [main] DEBUG nextflow.cli.CmdRun - Launching `main.nf` [focused_leibniz] - revision: 221fb0ce8c
+dic.-03 18:20:04.920 [main] DEBUG nextflow.Session - Session UUID: b07836bc-0309-415d-b9cb-f24ceb86d4da
+dic.-03 18:20:04.920 [main] DEBUG nextflow.Session - Run name: focused_leibniz
+dic.-03 18:20:04.921 [main] DEBUG nextflow.Session - Executor pool size: 12
+dic.-03 18:20:04.927 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+dic.-03 18:20:04.932 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=36; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+dic.-03 18:20:04.954 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 26.04.6 build 12646
+  Created: 09-07-2026 18:49 UTC (12:49 CDT)
+  System: Linux 7.3.1-1-cachyos
+  Runtime: Groovy 4.0.31 on OpenJDK 64-Bit Server VM 17.0.20.1+1
+  Encoding: UTF-8 (UTF-8)
+  Process: 153891@SuTuzi [127.0.1.1]
+  CPUs: 12 - Mem: 27.2 GB (1.3 GB) - Swap: 57.9 GB (56.4 GB)
+dic.-03 18:20:04.975 [main] DEBUG nextflow.Session - Work-dir: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/work [btrfs]
+dic.-03 18:20:04.976 [main] DEBUG nextflow.Session - Script base path does not exist or is not a directory: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/bin
+dic.-03 18:20:04.984 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+dic.-03 18:20:04.992 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+dic.-03 18:20:04.994 [main] DEBUG nextflow.Session - Observer factory (v2): DefaultObserverFactory
+dic.-03 18:20:05.034 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+dic.-03 18:20:05.043 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 13; maxThreads: 1000
+dic.-03 18:20:05.105 [main] DEBUG nextflow.Session - Session start
+dic.-03 18:20:05.109 [main] DEBUG nextflow.script.ScriptLoaderFactory - Using script parser v2
+dic.-03 18:20:05.992 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+dic.-03 18:20:06.144 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  _nf_script_3fd5761dcb1775b5: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/GENERAL/check_sex.nf
+  _nf_script_39c28c2278a6f046: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/GWAS_prep/main.nf
+  _nf_script_a3c891779650994e: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/TARGET_prep/rm_hicosnps.nf
+  _nf_script_3e1c4406ffe9579b: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/TARGET_prep/het_rate.nf
+  _nf_script_e710251682c0f465: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/TARGET_prep/filter_het.nf
+  _nf_script_eeed239a03e8feae: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/GWAS_prep/rm_dups.nf
+  _nf_script_9f185e6e623c4731: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/TARGET_prep/main.nf
+  _nf_script_33a430d682f8a52d: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/GENERAL/relatedness.nf
+  _nf_script_d2c1ef266cee22ba: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/GWAS_prep/standard_qc.nf
+  _nf_script_b7d0aea53d62e395: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/GWAS_prep/rm_ambiguous.nf
+  _nf_script_0583cdb6b1c242e1: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/TARGET_prep/judge_sample_size.nf
+  _nf_script_236b39f1f610db0d: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/TARGET_prep/unzip.nf
+  _nf_script_60ddd65ca1fdeb90: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/TARGET_prep/plink_qc.nf
+  _nf_script_cce01b8151780e6c: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/GENERAL/final_qc.nf
+  _nf_script_8cce40a621e02385: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/GWAS_prep/validate.nf
+  _nf_script_ad40a50b09c518b4: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/GENERAL/missmatching_snps.nf
+  _nf_script_3bf1f40f5fbe5626: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/GENERAL/duplicate_snps_general.nf
+  _nf_script_b444ea1558720f31: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/modules/GENERAL/setup_env.nf
+  Main: /home/suaria/GWAS_Tutorial/PRS-nextflow/1-scripts/nextflow/main.nf
+dic.-03 18:20:06.144 [main] DEBUG nextflow.Session - Session aborted -- Cause: Input file '../../3-output' does not exist
+dic.-03 18:20:06.165 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=0; failedCount=0; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=0ms; failedDuration=0ms; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=0; peakCpus=0; peakMemory=0; ]
+dic.-03 18:20:06.316 [main] DEBUG nextflow.cli.Launcher - Operation aborted
+nextflow.exception.AbortOperationException: Input file '../../3-output' does not exist
+	at nextflow.util.TypeHelper.asPathType(TypeHelper.groovy:151)
+	at nextflow.script.ParamsDsl.resolveFromCode(ParamsDsl.groovy:158)
+	at nextflow.script.ParamsDsl.apply(ParamsDsl.groovy:72)
+	at nextflow.script.ParamsDef.apply(ParamsDef.groovy:45)
+	at nextflow.script.BaseScript.run0(BaseScript.groovy:296)
+	at nextflow.script.BaseScript.run(BaseScript.groovy:308)
+	at nextflow.script.parser.v2.ScriptLoaderV2.runScript(ScriptLoaderV2.groovy:99)
+	at nextflow.script.parser.v2.ScriptLoaderV2.runScript(ScriptLoaderV2.groovy)
+	at nextflow.script.ScriptRunner.run(ScriptRunner.groovy:229)
+	at nextflow.script.ScriptRunner.execute(ScriptRunner.groovy:128)
+	at nextflow.cli.CmdRun.run(CmdRun.groovy:442)
+	at nextflow.cli.Launcher.run(Launcher.groovy:526)
+	at nextflow.cli.Launcher.main(Launcher.groovy:686)
